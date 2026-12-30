@@ -1,4 +1,4 @@
-impo pandas as pd
+import pandas as pd
 import matplotlib.pyplot as plt
 
 # This is to Load the Dataset 
