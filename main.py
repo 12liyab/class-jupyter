@@ -1,5 +1,5 @@
 import pandas as pd
-import matplotlib.pyplot as plt
+import matplotlib.pyplot as p
 
 # This is to Load the Dataset 
 df = pd.read_csv('ncr_ride_bookings (2).csv')
