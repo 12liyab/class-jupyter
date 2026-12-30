@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # This is to Load the Dataset 
-df = pd.read_csv('ncr_ride_bookings (2).c')
+df = pd.read_csv('ncr_ride_bookings (2).csv')
 
 # Data Cleaning and Preparation
 df['Booking Datetime'] = pd.to_datetime(df['Date'] + ' ' + df['Time'])
